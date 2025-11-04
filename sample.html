@@ -1,0 +1,1513 @@
+<img src="assets/img/banner (2).jpg" alt="Banner" class="responsive-image">
+
+<style>
+  .responsive-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 0;
+  }
+
+  /* 📱 Mobile Optimization */
+  @media (max-width: 768px) {
+    .responsive-image {
+      object-fit: contain;
+      width: 150%;
+      height: auto;
+      margin-top: 0;
+    }
+  }
+</style>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Chendure Hospital</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Great+Vibes&family=Sacramento&family=Dancing+Script:wght@400;600&family=Satisfy&family=Roboto:wght@400;500;700&family=Poppins:wght@400;600&family=Lato:wght@400;700&family=Open+Sans:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Favicons -->
+  <link href="assets/img/logo.png" rel="icon" sizes="32x32">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header sticky-top">
+
+    <div class="topbar d-flex align-items-center">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:chendurehospital24@outlook.com">chendurehospital24@outlook.com</a></i>
+          <i class="bi bi-phone d-flex align-items-center ms-4"><span>8148913069</span></i>
+        </div>
+        <div class="social-links d-none d-md-flex align-items-center">
+          <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div><!-- End Top Bar -->
+
+<!-- Loader Overlay -->
+<div id="page-loader" style="display:none;">
+  <img src="assets/img/loader2.gif" alt="Loading..." />
+</div>
+
+<!-- Header / Navbar Section -->
+<header id="header" class="branding d-flex align-items-center">
+  <div class="container position-relative d-flex align-items-center justify-content-between">
+
+    <!-- Logo -->
+    <!-- Logo -->
+<a href="index.html">
+  <img src="assets/img/chendure-logo.png" alt="Chendure Logo"
+       style="height: 90px; width: auto; max-width: 260px; object-fit: contain; display: block; transition: all 0.3s ease;">
+</a>
+
+
+    <!-- Navigation Menu -->
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Mobile Nav Toggle Icon -->
+    <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+
+    <!-- Appointment Button -->
+    <a class="cta-btn d-none d-sm-block" href="tel:8870978218">Make an Appointment</a>
+  </div>
+</header>
+
+<!-- Loader CSS -->
+<style>
+
+
+
+#page-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+#page-loader img {
+  width: 100px;
+  height: 100px;
+}
+.hero-img {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-banner {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
+
+/* 📱 Mobile Optimization */
+@media (max-width: 768px) {
+  .hero-banner {
+    height: auto;
+    width: 100%;
+    object-fit: contain;
+    margin-top: 0;
+  }
+}
+
+</style>
+
+<!-- JS -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const navLinks = document.querySelectorAll('#navmenu a');
+  const loader = document.getElementById('page-loader');
+  const mobileToggle = document.querySelector('.mobile-nav-toggle');
+  const navMenu = document.querySelector('#navmenu');
+
+  // Mobile menu toggle
+  mobileToggle.addEventListener('click', function() {
+    navMenu.classList.toggle('navmenu-active');
+    this.classList.toggle('bi-x');
+  });
+
+  // Loader and menu behavior
+  navLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      loader.style.display = 'flex'; // Show loader
+
+      // Close mobile nav
+      navMenu.classList.remove('navmenu-active');
+      mobileToggle.classList.remove('bi-x');
+
+      if (href.startsWith('#')) {
+        e.preventDefault();
+        setTimeout(() => {
+          document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+          loader.style.display = 'none'; // Hide loader
+        }, 700);
+      } else {
+        setTimeout(() => {
+          window.location.href = href;
+        }, 300);
+      }
+    });
+  });
+});
+</script>
+
+<!-- CSS -->
+<style>
+/* Default Styles */
+.navmenu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+.navmenu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Mobile View */
+@media (max-width: 991px) {
+  .navmenu {
+    position: fixed;
+    top: 0;
+    right: -270px; /* Hidden initially */
+    height: 100vh;
+    width: 250px;
+    background: #fff;
+    box-shadow: -3px 0 10px rgba(0,0,0,0.1);
+    border-left: 2px solid #00a99d; /* soft hospital-themed color border */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 80px 20px 20px;
+    transition: right 0.4s ease-in-out;
+    z-index: 999;
+  }
+
+  .navmenu.navmenu-active {
+    right: 0; /* Slides in from right */
+  }
+
+  .navmenu ul {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .navmenu a {
+    font-size: 18px;
+    color: #005b58;
+    transition: color 0.3s;
+  }
+
+  .navmenu a:hover {
+    color: #00a99d;
+  }
+
+  .mobile-nav-toggle {
+    font-size: 30px;
+    color: #005b58;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  .cta-btn {
+    display: none; /* hide button on small screen */
+  }
+}
+</style>
+
+  </header>
+  
+
+  <main class="main">
+
+ <section id="hero" class="hero section light-background">
+  <div class="container-fluid p-0"> <!-- Full width container -->
+
+    <!-- ✅ Hero Image -->
+    <div class="hero-img">
+      <img src="assets/img/banner (2).jpg" alt="Chendure Hospital" class="hero-banner">
+    </div>
+
+    <!-- ✅ Content Boxes -->
+    <div class="container mt-4">
+      <div class="row gy-4 justify-content-center">
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+          <div class="why-box" data-aos="zoom-out" data-aos-delay="200">
+            <h3>Why Choose Chendure?</h3>
+            <p>
+              Celebrate 6 years of trusted care at Chendure Multispeciality Hospital — where advanced technology meets compassionate healing.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+          <div class="icon-box" data-aos="zoom-out" data-aos-delay="300">
+            <i class="bi bi-clipboard-data"></i>
+            <h4>General Medicine</h4>
+            <p>Expert care for various health conditions with accurate diagnosis, preventive measures, and personalized treatment for all ages.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+          <div class="icon-box" data-aos="zoom-out" data-aos-delay="400">
+            <i class="bi bi-hospital-fill"></i>
+            <h4>Emergency Medicine</h4>
+            <p>24/7 emergency care with expert doctors and advanced equipment to handle critical cases quickly and safely.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+          <div class="icon-box" data-aos="zoom-out" data-aos-delay="500">
+            <i class="bi bi-shield-plus"></i>
+            <h4>Preventive Health</h4>
+            <p>Early detection and wellness programs to maintain long-term health and prevent future illnesses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ✅ Hero Section Base */
+.hero {
+  /* background: #f9f9f9; */
+  overflow: hidden;
+}
+
+
+.hero-img {
+  margin-top: -90px;
+  width: 100%;
+  height: 70vh; 
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-img img.hero-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+.hero .why-box,
+.hero .icon-box {
+  background: white;
+  padding: 1.2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+/* ✅ Icon Styling (Color + Bold Effect) */
+.hero .icon-box i {
+  color: #00a368;          /* Brand green color */
+  font-weight: 700;        /* Makes icon bold */
+  font-size: 2.2rem;       /* Slightly larger for visibility */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Optional: subtle hover color change */
+.hero .icon-box:hover i {
+  color: #0059a3;          /* Secondary brand color on hover */
+  transform: scale(1.15);  /* Light zoom effect */
+}
+
+
+.hero .why-box:hover,
+.hero .icon-box:hover {
+  transform: translateY(-5px);
+}
+
+
+@media (max-width: 991px) {
+  .hero-img {
+    height: 45vh;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-img {
+    height: 35vh; 
+  }
+
+  .hero .why-box,
+  .hero .icon-box {
+    margin: 0 0.5rem;
+  }
+}
+</style>
+
+    
+ <!-- About Section -->
+<!-- About Section -->
+<section id="about" class="about section">
+  <div class="container">
+    <div class="row gy-4 gx-5 align-items-center">
+
+      <!-- Left: Video -->
+      <div class="about-video col-lg-6 d-flex justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="200">
+        <video class="img-fluid" 
+               controls 
+               style="width:100%; max-height:450px; height:auto; border-radius:8px; display:block;" 
+               poster="assets/img/1.png">
+          <source src="video/chendure.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <!-- Right: About Content -->
+      <div class="col-lg-6 content d-flex flex-column justify-content-center" data-aos="fade-up" data-aos-delay="100">
+        <h3>About Us</h3>
+        <p>
+          Dolor iure expedita id fuga asperiores qui sunt consequatur minima. Quidem voluptas deleniti. Sit quia molestiae quia quas qui magnam itaque veritatis dolores. Corrupti totam ut eius incidunt reiciendis veritatis asperiores placeat.
+        </p>
+        <ul>
+          <li>
+            <i class="fa-solid fa-vial-circle-check"></i>
+            <div>
+              <h5>Ullamco laboris nisi ut aliquip consequat</h5>
+              <p>Magni facilis facilis repellendus cum excepturi quaerat praesentium libre trade</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-pump-medical"></i>
+            <div>
+              <h5>Magnam soluta odio exercitationem reprehenderi</h5>
+              <p>Quo totam dolorum at pariatur aut distinctio dolorum laudantium illo direna pasata redi</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-heart-circle-xmark"></i>
+            <div>
+              <h5>Voluptatem et qui exercitationem</h5>
+              <p>Et velit et eos maiores est tempora et quos dolorem autem tempora incidunt maxime veniam</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fa-solid fa-user-doctor"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="85" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Doctors</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fa-regular fa-hospital"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="18" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Departments</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fas fa-flask"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="300000" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Happy Patients</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fas fa-award"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="25" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Hospital Rooms</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+       <p style="font-family: 'Roboto', 'Arial', sans-serif; font-size: 30px; font-weight: 500; color: black; text-align: center;"> Advanced Treatments, Compassionate Care</p>
+
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item  position-relative">
+              <div class="icon">
+               <i class="fas fa-stethoscope"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Outpatient Services</h3>
+              </a>
+              <p>Our Outpatient Services provide expert consultations across multiple specialties for accurate diagnosis and timely treatment. We focus on personalized care and follow-up to ensure your health and well-being are always prioritized.</p>
+            </div> 
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fas fa-briefcase-medical"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Critical care management</h3>
+              </a>
+              <p>Our Critical Care Management offers 24/7 monitoring and advanced treatment for critically ill patients.Our expert team ensures timely interventions and personalized care to support patient recovery.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>24*7 services</h3>
+              </a>
+              <p>Our 24*7 Services provide uninterrupted medical care, ensuring patients receive timely attention whenever needed.Our dedicated team is always on standby to handle emergencies and support ongoing healthcare needs.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fas fa-ambulance"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>24*7 pharmacy</h3>
+              </a>
+              <p>Our 24*7 Pharmacy offers continuous access to prescription and over-the-counter medications, ensuring patients never face delays in treatment.With professional pharmacists on duty at all times, we provide expert guidance and safe dispensing around the clock.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+               <i class="fas fa-syringe"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Major OT</h3>
+              </a>
+              <p>Our Major Operation Theatre (OT) is equipped with advanced surgical technology to perform complex procedures safely and efficiently.We ensure a sterile environment and skilled surgical teams to provide precise care for every patient.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+               <i class="fas fa-heartbeat"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>ICU Division</h3>
+              </a>
+              <p>Our ICU Division provides specialized care for critically ill patients with continuous monitoring and advanced life-support systems.Our experienced medical team ensures timely interventions and personalized treatment to support patient recovery.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fas fa-x-ray"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>USG</h3>
+              </a>
+              <p>Our USG Services offer high-resolution imaging to help doctors diagnose conditions quickly and accurately.Equipped with modern ultrasound machines, we provide safe, non-invasive scans with expert interpretation for effective patient care.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+               <i class="fas fa-file-medical"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>X-RAY</h3>
+              </a>
+              <p>Our X-Ray Services provide fast and accurate imaging to help detect and diagnose a wide range of medical conditions.With advanced digital X-ray technology, we ensure clear images for precise evaluation and timely treatment.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+              <i class="fas fa-file-medical"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>ECG</h3>
+              </a>
+              <p>Our ECG (Electrocardiogram) Services help monitor heart health and detect any cardiac irregularities promptly.With advanced ECG equipment and expert cardiology support, we ensure accurate readings for timely diagnosis and treatment.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+               <i class="fas fa-flask"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>LAB</h3>
+              </a>
+              <p>Our Laboratory Services provide accurate and timely diagnostic testing to support effective medical treatment. Equipped with advanced technology and experienced technicians, we ensure precise results for a wide range of medical conditions.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+              <i class="fas fa-procedures"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Inpatient Admission Care</h3>
+              </a>
+              <p>Our Inpatient Admission Care provides comfortable rooms and personalized medical attention for patients requiring extended treatment.With a dedicated healthcare team, we ensure continuous monitoring and compassionate care throughout the hospital stay.</p>
+              <a href="#" class="stretched-link"></a>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+      </div>
+
+    </section><!-- /Services Section -->
+
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Departments</h2>
+        <p style="font-family: 'Roboto', 'Arial', sans-serif; font-size: 30px; font-weight: 500; color: black; text-align: center;">Specialized Departments for Complete Healthcare</p>
+     
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#departments-tab-1">General surgery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-2">Plastic surgery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-3">Orthopedic surgery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-4">Pediatric surgery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-5">Critical care</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-6">Obstetrics and gynecology</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-7">Dental</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-8">Radiology</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane active show" id="departments-tab-1">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>General surgery</h3>
+                    <p class="fst-italic">At Chendure Multispeciality Hospital, our General Surgery Department stands as a center of surgical excellence, where medical expertise meets compassionate care. We are committed to providing safe, precise, and patient-centered surgical solutions, supported by state-of-the-art technology and an expert surgical team.</p>
+                    <p>Our department handles a wide range of surgical procedures — from simple outpatient surgeries to complex and emergency operations — ensuring that every patient receives personalized care and optimal outcomes.</p>
+                    <p>At Chendure, we believe that surgery is not just about treatment — it’s about healing with trust, precision, and compassion.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-1.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-2">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Plastic Surgery</h3>
+                    <p class="fst-italic"><strong>Restoring Form, Function, and Confidence with Precision Care </strong>Our Plastic & Reconstructive Surgery Department combines medical excellence, artistry, and advanced technology to help patients restore appearance, function, and self-confidence. Whether it’s reconstructive surgery after trauma, corrective procedures for congenital conditions, or aesthetic enhancements, our team ensures results that are both safe and natural-looking.</p>
+                    <p>We believe plastic surgery is not only about appearance — it’s about healing, restoration, and improving quality of life. Every procedure is performed with precision, compassion, and attention to detail, ensuring patients achieve both functional recovery and aesthetic satisfaction.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-2.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-3">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Orthopedic surgery</h3>
+                    <p class="fst-italic"><strong>Restoring Mobility, Relieving Pain, and Rebuilding Lives</strong> Our Orthopedic Surgery Department specializes in the diagnosis, treatment, and rehabilitation of musculoskeletal conditions, helping patients regain mobility, strength, and confidence. With a team of highly skilled orthopedic surgeons and access to modern surgical technologies, we deliver world-class care for bone, joint, muscle, and spine-related disorders. We also focus on early diagnosis and minimally invasive techniques to ensure faster recovery, reduced hospital stay, and better long-term outcomes for every patient.</p>
+                    <p>Whether you’re suffering from joint pain, fractures, arthritis, or sports injuries, our goal is to provide safe, effective, and personalized orthopedic care that restores your quality of life.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-3.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-4">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Pediatric surgery</h3>
+                    <p class="fst-italic"><strong>Specialized Care for Your Child’s Health and Well-Being</strong> Our Pediatric Surgery Department is dedicated to providing comprehensive surgical care for infants, children, and adolescents. We understand that children are not just small adults — they require specialized surgical techniques, equipment, and compassionate care tailored to their unique needs.</p>
+                    <p>From common childhood procedures to complex surgeries, our pediatric surgeons ensure that every child receives safe, precise, and gentle care, supporting both physical recovery and emotional comfort.</p>
+                    <p>We follow a multidisciplinary approach, working with pediatricians, anesthesiologists, nutritionists, and rehabilitation specialists. Each child receives a personalized treatment plan focused on surgical success, growth, and long-term well-being. Parents are kept informed throughout, ensuring a safe and reassuring environment for the whole family.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-4.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-5">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Critical care</h3>
+                    <p class="fst-italic"><strong>Advanced Life Support and Comprehensive Intensive Care</strong>Our Critical Care Department is dedicated to providing round-the-clock, high-quality care for patients with life-threatening illnesses or severe medical conditions. We specialize in monitoring, managing, and treating critically ill patients, ensuring rapid intervention and optimal outcomes.</p>
+                    <p> Equipped with state-of-the-art Intensive Care Units (ICUs), modern monitoring systems, and advanced life-support technology, our team of critical care specialists, intensivists, nurses, and support staff works together to provide timely, precise, and compassionate care. Our ICU ensures continuous monitoring, quick decision-making, and personalized treatment plans tailored to each patient's condition.</p>
+                    <p> We also provide emotional support and guidance to families, keeping them informed throughout the critical care journey. Advanced ventilators, dialysis support, and cardiac monitoring systems enable us to manage even the most complex cases effectively.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-5.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+               <div class="tab-pane" id="departments-tab-6">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Obstetrics and gynecology</h3>
+                    <p class="fst-italic"><strong>Comprehensive Care for Women’s Health and Pregnancy</strong> Our Obstetrics & Gynecology Department is dedicated to providing complete healthcare for women across all stages of life — from adolescence to pregnancy, childbirth, and menopause. We focus on preventive care, diagnosis, treatment, and surgical interventions, ensuring women receive personalized, compassionate, and evidence-based care.</p>
+                    <p>Our expert gynecologists and obstetricians specialize in managing high-risk pregnancies, fertility support, and advanced laparoscopic procedures.
+                        We provide modern maternity facilities with round-the-clock monitoring for mother and baby safety.</p>
+                      <p>From routine checkups to specialized treatments, we ensure every woman’s journey toward wellness is comfortable, safe, and supported with utmost care.</p>
+                  </div>
+                      <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-5.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+               <div class="tab-pane" id="departments-tab-7">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Dental</h3>
+                    <p class="fst-italic"><strong>Healthy Smiles Start Here </strong>Our Dental Department provides complete care for your teeth and gums. From regular check-ups to advanced treatments, we make sure every patient feels safe, comfortable, and cared for.</p>
+                    <p>Our friendly team uses modern dental tools and clean practices to keep your smile healthy and bright. We focus on preventing dental problems, giving gentle treatments, and helping you maintain good oral hygiene. Every visit is about keeping your teeth strong and your smile confident.</p>
+                    <p>We also provide cosmetic treatments like teeth whitening, veneers, and braces to enhance your smile. Children receive special care in a friendly environment, making their dental visits stress-free. Our goal is to ensure healthy teeth and gums for a lifetime.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-5.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+               <div class="tab-pane" id="departments-tab-8">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Radiology</h3>
+                    <p class="fst-italic"><strong>Accurate Diagnosis with Advanced Imaging </strong>Our Radiology Department provides safe and precise imaging services to help detect and monitor various medical conditions. Using modern technology like X-rays, CT scans, MRI, and ultrasound, we ensure accurate results that help doctors plan the best treatment for you.</p>
+                    <p>Our experienced team of radiologists and technicians focuses on patient comfort, safety, and timely reporting, making your diagnostic experience smooth and stress-free.</p>
+                  <p>We also support all medical specialties, including orthopedics, cardiology, neurology, and pediatrics, providing high-quality imaging for patients of all ages.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-5.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Departments Section -->
+
+   <!-- Doctors Section -->
+<section id="doctors" class="doctors section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Doctors</h2>
+        <p style="font-family: 'Roboto', 'Arial', sans-serif; font-size: 36px; font-weight: 700; color: black; text-align: center;">Healing hands, caring hearts.</p>
+      </div><!-- End Section Title -->
+ 
+
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Doctor 1 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor1.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. R. Praveen Kumar MBBS.,FCD </h4>
+            <span>Chief Consultant</span>
+            <p>Specialized in Orthopedics with over 15 years of experience in advanced surgical care.</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+      <!-- Doctor 2 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor2.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. D.R. Hariharan (DNB Ortho) </h4>
+            <span>Consultant Orthopedic Surgeon</span>
+            <p>🩺 <strong>Consulting Hours:</strong> Every Tuesday & Friday ⏰ 8:30 PM – 9:30 PM</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+      <!-- Doctor 3 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor3.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. L. Latha MBBS, MS (OG), FRM, DRM, MRCOG</h4>
+            <span>Consultant – Obstetrics and Gynaecology</span>
+            <p>🩺 <strong>Consulting Hours:</strong> Every Saturday, 1:30 PM – 3:30 PM</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+      <!-- Doctor 4 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor4.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;"> Dr. P. Uthra MD (Anesthesia)</h4>
+            <span>Consultant Anesthesiologist</span>
+            <p>Focused on neuro and spine care with expertise in advanced minimally invasive procedures.</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+      <!-- Doctor 5 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor5.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. Jayaprakash, MS, MCH (Pediatric Surgery)</h4>
+           <span>Consultant Pediatric Surgeon</span>
+            <p>Specialized in advanced diagnostic imaging for precise treatment planning.</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+      <!-- Doctor 6 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="600">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor6.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. P. Vignesh Prabu, MDS, FCMFTS</h4>
+            <span>Consultant Oral and Maxillofacial Surgeon and Craniofacial Surgeon</span>
+            <p>Ensures safe and comfortable surgical experiences with precision anesthesia care.</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+      <!-- Doctor 7 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="700">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor7.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. Swaroop, MS, MCh (Plastic Surgery)</h4>
+            <span>Consultant Plastic Surgeon</span>
+            <p>Focused on child bone health and growth-related orthopedic care.</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+      <!-- Doctor 8 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="800">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor8.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. Kavitha Lakshmi, DMRD (Radiology)</h4>
+            <span>Consultant Radiologist</span>
+            <p>Provides critical care expertise for emergency orthopedic and trauma cases.</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+       <!-- Doctor 9 -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="800">
+        <div class="team-member d-flex align-items-start">
+          <div class="pic"><img src="assets/img/doctors/doctor8.jpeg" class="img-fluid" alt=""></div>
+          <div class="member-info">
+            <h4 style="color:black;">Dr. K. Harichandrika, BDS</h4>
+            <span>Dental Surgeon</span>
+            <p>Provides critical care expertise for emergency orthopedic and trauma cases.</p>
+            <div class="social">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div><!-- End Team Member -->
+
+
+    </div>
+  </div>
+</section><!-- /Doctors Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Health & Hospital FAQs</h2>
+        <p style="font-family: 'Roboto', 'Arial', sans-serif; font-size: 30px; font-weight: 500; color: black; text-align: center;">
+  Learn More About Our Hospital Policies and Care</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active">
+                <h3>1. What services does Chendure Multispeciality Hospital offer?</h3>
+                <div class="faq-content">
+                  <p>Chendure Multispeciality Hospital provides a wide range of healthcare services including General Medicine, Orthopedics, Pediatrics, Gynecology, Diabetology, and 24/7 Emergency Care. We also offer preventive health check-ups and specialized treatments with modern medical technology.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>2. Do you have specialized doctors for different departments?</h3>
+                <div class="faq-content">
+                  <p>Absolutely! We have a team of highly qualified and experienced doctors dedicated to providing expert care across all medical needs. Each specialist works collaboratively to ensure patients receive the most accurate diagnosis and effective treatment.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>3. Does the hospital have an emergency department?</h3>
+                <div class="faq-content">
+                  <p>Yes, our 24/7 emergency department is equipped with advanced facilities and experienced doctors to handle critical situations such as accidents, trauma, heart attacks, and other medical emergencies.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>4. Where is Chendure Multispeciality Hospital located?</h3>
+                <div class="faq-content">
+                  <p>Chendure Multispeciality Hospital is located in Somanur, making it easily accessible for patients from Mangalam, Avinashi, Tirupur, and nearby areas. The hospital is situated on a main road with convenient parking facilities and public transport access.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>5. What makes Chendure Hospital different from other hospitals?</h3>
+                <div class="faq-content">
+                  <p>Chendure Multispeciality Hospital stands out for its combination of advanced medical technology, compassionate care, and affordable treatment. Our dedicated team focuses on personalized attention, accurate diagnosis, and timely medical support, ensuring every patient receives the best possible care.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>6. How does Chendure Hospital maintain hygiene and safety standards?</h3>
+                <div class="faq-content">
+                  <p>We follow strict hygiene and infection control measures in every department. Our cleaning staff ensures all wards, operation theatres, and ICUs meet the highest safety standards.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+            </div>
+          </div><!-- End Faq Column-->
+        </div>
+      </div>
+    </section><!-- /Faq Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <div class="container">
+
+        <div class="row align-items-center">
+
+          <div class="col-lg-5 info" data-aos="fade-up" data-aos-delay="100">
+            <h3>Testimonials</h3>
+            <p>
+              At our hospital, every patient’s well-being is our top priority.We provide compassionate, personalized care tailored to each individual.Hear directly from those who experienced our trusted healthcare services.
+            </p>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Ambika Ambika. S</h3>
+                        <h4>Ceo &amp; Founder</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span> When my husband was injured and came to Senthur Hospital, they immediately took him to the emergency ward. I understood what to do with his condition. Dr. Praveen Kumar shifted him to the ICU and gave him good treatment. He is now recovering well. My heartfelt thanks to the doctor and nurses..</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Badma Balachandhiran</h3>
+                        <h4>Designer</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Doctors a d nurse service are good..hospital cleaning is good..</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>LEO FRANKLIN</h3>
+                        <h4>Store Owner</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Good service</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Thiru Thitu</h3>
+                        <h4>Freelancer</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Emergency aa vanthom quick aa response panni treatment lam paathanga..nursing care is good.. doctor praveen kumar avarkaluku romba nandri..</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Tharikaida Family</h3>
+                        <h4>Entrepreneur</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>I received very good treatment. The child was well taken care of. It is a good hospital where the doctor, nurse and everyone take good care of him.</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Gallery</h2>
+       <p style="font-family: 'Roboto', 'Arial', sans-serif; font-size: 30px; font-weight: 700; color: black; text-align: center;">
+ Capturing Moments of Wellness</p>
+      </div><!-- End Section Title -->
+
+      <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-0">
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets\img\gallery\photo1.jpeg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets\img\gallery\photo1.jpeg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets\img\gallery\photo1.jpeg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-4.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-5.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-6.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-7.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-8.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets\img\gallery\photo1.jpeg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Gallery Section -->
+<!-- Contact Section -->
+<section id="contact" class="contact section light-background" style="background-color: white;">
+  <div class="container">
+    <div class="section-title" data-aos="fade-up">
+      <h2>Contact Us</h2>
+<p style="font-family: 'Roboto', 'Arial', sans-serif; font-size: 30px; font-weight: 500; color: black; text-align: center;">
+  Let’s Take Care of Your Health Together – Get in Touch
+</p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <!-- Contact Info -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="info-box">
+          <div class="info-item d-flex">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h5>Our Location</h5>
+              <p>Mangalam Rd, Samalapuram, Tamil Nadu 641663</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex mt-3" style="background-color: white;">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h5>Call Us</h5>
+              <p>+91 8870978218</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex mt-3" style="background-color: white;">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h5>Email</h5>
+              <p>chendurehospital24@outlook.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google Map -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="map-box" style="border-radius:8px; overflow:hidden;">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.525487889909!2d77.1954865!3d11.0741587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba907272d0f0bdd%3A0x7b9e42ff41ce119b!2sCHENDURE%20HOSPITAL!5e0!3m2!1sen!2sin!4v1760077854040!5m2!1sen!2sin"
+            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+  <footer id="footer" class="footer light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+      <img src="assets/img/chendure-logo-footer.png" alt="Chendure Hospital Logo" class="img-fluid logo-img"></a>
+          <div class="footer-contact pt-3">
+            <p> Mangalam Rd, Samalapuram</p>
+            <p>Tirupur, Tamil Nadu 641663</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>8148913069</span></p>
+            <p><strong>Email:</strong> <span>chendurehospital24@outlook.com</span></p>
+          </div>
+          <!-- <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div> -->
+        </div>
+        <div class="col-lg-2 col-md-3 footer-links">
+        <h4 style="color:white;">Useful Links</h4>
+        <ul>
+        <li><a href="#hero" style="color:white;">Home</a></li>
+        <li><a href="#about" style="color:white;">About us</a></li>
+        <li><a href="#services" style="color:white;">Services</a></li>
+        <li><a href="#departments" style="color:white;">Departments</a></li>
+        <li><a href="#doctors" style="color:white;">Doctors</a></li>
+        <li><a href="#contact" style="color:white;">Contact</a></li>
+       </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4 style="color:white;">Info</h4>
+          <p>Committed to Comprehensive Healthcare – Delivering Expert Treatment Across Specialties with Compassion, Innovation, and Patient-Centered Care. Your Health, Our Priority.</p>
+        </div>
+
+       <div class="col-lg-2 col-md-3 footer-links">
+  <h4 style="color: white;">Our Location</h4>
+  <div class="map-box">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.525487889909!2d77.1954865!3d11.0741587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba907272d0f0bdd%3A0x7b9e42ff41ce119b!2sCHENDURE%20HOSPITAL!5e0!3m2!1sen!2sin!4v1760077854040!5m2!1sen!2sin" width="300" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</div>
+
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p><span></span> <strong class="px-1 sitename">2025 Chendure Hospital</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+      Developed and Marketed by <a href="https://catchypeak.com/" style="color:yellow;">Catchy Peak</a> 
+      </div>
+    </div>
+
+  </footer>
+<!-- Instagram Icon -->
+<a href="https://www.instagram.com/care_ortho_hospital/?igshid=ZDdkNTZiNTM%3D" class="float instagram" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<!-- Phone Icon -->
+<a href="tel:8870978218" class="float phone">
+<i class="fas fa-phone-alt"></i>
+</a>
+<p class="contact-text"><a href="tel:#">Call Now:8870978218 </a></p>
+
+<!-- WhatsApp Icon -->
+<a href="https://wa.me/#" class="float whatsapp" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+<p class="contact-text"><a href="https://wa.me/8870978218">8870978218</a></p>
+
+<style>
+/* Base style for all floating icons */
+.float {
+	position: fixed;
+	right: 20px;
+	color: white;
+	border-radius: 50%;
+	width: 50px;
+	height: 50px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+	text-decoration: none;
+	transition: opacity 0.3s ease;
+	font-size: 24px;
+	margin-bottom: 15px; /* Spacing between icons */
+}
+
+.whatsapp { 
+    background-color: #25D366;
+    width: 50px;  
+    height: 50px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px; 
+    position: fixed;
+    bottom: 10px;
+    right: 20px; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); 
+}
+.whatsapp i {
+    color: white; 
+    font-size: 24px;
+}
+
+.phone {
+	background-color: #34B7F1;
+	bottom: 85px;
+}
+
+.instagram { 
+    background: linear-gradient(45deg, #f9a800, #d62976, #962fbf, #4f5bd5);
+    width: 50px;  /* Adjust size as needed */
+    height: 50px; /* Adjust size as needed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px; 
+    position: fixed;
+    bottom: 150px;
+    right: 20px; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); 
+}
+
+.instagram i {
+    color: white; 
+    font-size: 24px; 
+}
+
+
+/* Hover effect for all icons */
+.float:hover {
+	opacity: 0.8;
+}
+
+/* Style for contact text */
+.contact-text {
+	position: fixed;
+	right: 80px;
+	color: #333;
+	font-size: 16px;
+	font-weight: bold;
+}
+
+.contact-text a {
+	text-decoration: none;
+	color: #333;
+}
+
+.contact-text a:hover {
+	color: #007bff;
+}
+</style>
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
